@@ -13,7 +13,7 @@ and MLflow for experiment tracking and model registry.
 ## Setup Instructions
 
 ### 1. Clone Repository
-git clone <your-repo-url>
+git clone https://github.com/tabidah-usmani/MLOPS-airflow-mlflow.git
 cd mlops-assignment2
 
 ### 2. Create Virtual Environment
