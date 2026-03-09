@@ -23,7 +23,7 @@ The pipeline predicts passenger survival using the Titanic dataset.
 ### 1. Clone Repository
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/tabidah-usmani/MLOPS-airflow-mlflow.git
 cd mlops-assignment2
 ```
 
